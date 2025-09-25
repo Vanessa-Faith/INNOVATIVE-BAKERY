@@ -1,0 +1,22 @@
+{
+  "categories": [
+    {"id": "1", "name": "Bread", "icon": "🍞"},
+    {"id": "2", "name": "Pastries", "icon": "🥐"},
+    {"id": "3", "name": "Cakes", "icon": "🎂"},
+    {"id": "4", "name": "Cookies", "icon": "🍪"}
+  ],
+  "products": [
+    {"id": "1", "name": "Sourdough Bread", "price": 1349, "categoryId": "1", "featured": true, "available": true, "inventory": 25, "lowStockThreshold": 10, "icon": "🥖", "rating": 4.8},
+    {"id": "2", "name": "Whole Wheat Bread", "price": 1049, "categoryId": "1", "featured": false, "available": true, "inventory": 15, "lowStockThreshold": 10, "icon": "🍞", "rating": 4.6},
+    {"id": "3", "name": "Baguette", "price": 749, "categoryId": "1", "featured": true, "available": true, "inventory": 30, "lowStockThreshold": 10, "icon": "🥖", "rating": 4.7},
+    {"id": "4", "name": "Croissant", "price": 599, "categoryId": "2", "featured": true, "available": true, "inventory": 20, "lowStockThreshold": 10, "icon": "🥐", "rating": 4.9},
+    {"id": "5", "name": "Danish Pastry", "price": 674, "categoryId": "2", "featured": false, "available": true, "inventory": 12, "lowStockThreshold": 10, "icon": "🥐", "rating": 4.5},
+    {"id": "6", "name": "Chocolate Cake", "price": 3749, "categoryId": "3", "featured": true, "available": true, "inventory": 8, "lowStockThreshold": 5, "icon": "🎂", "rating": 4.8},
+    {"id": "7", "name": "Vanilla Cake", "price": 3449, "categoryId": "3", "featured": false, "available": true, "inventory": 6, "lowStockThreshold": 5, "icon": "🎂", "rating": 4.6},
+    {"id": "8", "name": "Chocolate Chip Cookies", "price": 449, "categoryId": "4", "featured": true, "available": true, "inventory": 40, "lowStockThreshold": 15, "icon": "🍪", "rating": 4.7},
+    {"id": "9", "name": "Oatmeal Raisin Cookies", "price": 449, "categoryId": "4", "featured": false, "available": true, "inventory": 35, "lowStockThreshold": 15, "icon": "🍪", "rating": 4.4},
+    {"id": "10", "name": "Ciabatta", "price": 899, "categoryId": "1", "featured": false, "available": false, "inventory": 0, "lowStockThreshold": 10, "icon": "🥖", "rating": 4.5}
+  ],
+  "orders": [],
+  "customers": []
+}
